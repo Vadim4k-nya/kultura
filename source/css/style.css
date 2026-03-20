@@ -1,0 +1,277 @@
+@font-face {
+    font-weight: 400;
+    font-family: "Montserrat";
+    font-style: normal;
+    src: url("../fonts/Montserrat-Regular.woff") format("woff");
+}
+
+@font-face {
+    font-weight: 700;
+    font-family: "Montserrat";
+    font-style: normal;
+    src: url("../fonts/Montserrat-Bold.woff") format("woff");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat";
+    color: #333;
+    line-height: 1.5;
+    background-color: #fff;
+}
+
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header-logo {
+    margin-bottom: 25px;
+    max-width: 250px;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #888;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #000;
+}
+
+
+.hero-section {
+    position: relative;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.hero-icon {
+    position: relative;
+    font-size: 30px;
+    background: #ff6b35;
+    padding: 10px 13px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    margin-top: 70px;
+}
+
+.hero-title {
+    position: relative;
+    font-size: 64px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+}
+
+.hero-text {
+    position: relative;
+    max-width: 600px;
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 0.9;
+    margin-top: auto;
+    padding-bottom: 70px;
+}
+
+/* СЕКЦИЯ ОБЗОРЫ (GRID ТУТ) */
+.reviews-section {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 равные колонки */
+    gap: 40px;
+}
+
+.reviews-title {
+    grid-column: 1 / -1; /* Заголовок на всю ширину сверху */
+    text-transform: uppercase;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #000;
+    margin: 0 auto;
+}
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer; /* Делаем курсор рукой при наведении */
+}
+
+.review-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    background-color: #eee;
+    transition: filter 0.3s ease; /* Плавное затемнение */
+}
+
+.review-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #000;
+    font-weight: bold;
+    transition: color 0.3s ease; /* Плавная смена цвета */
+}
+
+.review-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+.review-card:hover h3 {
+    color: #ff6b35; /* Оранжевый заголовок */
+}
+
+.review-card:hover .review-img {
+    filter: brightness(0.7); /* Затемнение картинки */
+}
+
+
+.subscription-section {
+    background-color: #f7f7f7;
+    height: 500px; /* Фиксируем высоту секции */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Скрываем края круга */
+    position: relative;
+}
+
+.promo-circle {
+    background: #fff;
+    width: 800px; /* Круг теперь больше высоты секции */
+    height: 800px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px;
+    box-shadow: 0 5px 40px rgba(0,0,0,0.05);
+    flex-shrink: 0; /* Чтобы круг не сплющивался */
+}
+
+.promo-label {
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.promo-item {
+    margin-bottom: 30px;
+}
+
+.promo-item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.promo-item p {
+    font-size: 13px;
+    color: #777;
+    max-width: 350px;
+}
+
+.btn-main {
+    background-color: #ff6b35;
+    color: #fff;
+    border: none;
+    padding: 15px 45px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #e55a2b;
+}
+
+
+.footer {
+    background-color: #555;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.footer .nav-link {
+    color: #bbb;
+}
+
+.footer .nav-link:hover {
+    color: #fff;
+}
+
+.social-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.social-icon {
+    background: #fff;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+}
+
+.social-icon img {
+    width: 20px;
+}
